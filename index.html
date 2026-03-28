@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>password generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <section>
+            <div class="card">
+                <form action="">
+              
+                <h2>password generator</h2>
+                <hr>
+                <div class="form-group"><input type="password" id="password" name="password" placeholder="password" > <input type="checkbox" name="hide_pass" id=""> <span class="copy">copy</span>
+                <span> </span></div>
+                    <div class="form-group">
+                        <label for="length">password length</label>
+                   <input type="range" id="length" min="4" max="50" value="10">                    
+                    </div>
+                   <div class=" ">
+                 <h3>password settings</h3>
+                 <div class="settings">
+                <div class="checkbox-group">
+                    <label for="lowercase">lovercase<input type="checkbox" id="lowercase" name="lowercase"></label>
+                   <label for="numbers">numbers<input type="checkbox" id="numbers" name="numbers"></label>
+                   <label for="exclude-duplicate">exclude duplicate<input type="checkbox" id="exclude-duplicate" name="exclude-duplicate"></label>
+                </div>
+                  <div class="checkbox-group">
+
+                     <label for="uppercase">uppercase<input type="checkbox" id="uppercase" name="uppercase"></label>
+                   <label for="symbols">symbols<input type="checkbox" id="symbols" name="symbols"></label>
+                   <label for="include-spaces">include space<input id="include-spaces" type="checkbox" name="include-spaces"></label>
+                </div>
+                  
+                  </div>  
+                </div>
+                  <button class="btn">generate password</button>
+                     
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- 
+    http://127.0.0.1:5500/?password=&length=50&lowercase=on&numbers=on&exclude-duplicate=on&uppercase=on&symbols=on&include-spaces=on -->
+    <script src="main.js"></script>
+</body>
+</html>

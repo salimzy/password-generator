@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: aliceblue;
+    
+}
+main{
+    background-color: azure;
+
+}
+section{
+margin: 10px;
+}
+.card{
+border-radius: 7px;
+box-shadow: 2cm;
+}
+h2{
+    font-weight: bold;
+    margin: 10px;
+}
+.card{
+    margin: 10px;
+border: gray 1px solid;
+    padding: 10px;
+
+}
+.settings{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+     border: gray 1px solid;
+     margin: 15px;
+}
+.checkbox-group{
+    display: flex;
+   
+    gap: 20px;
+}
+.checkbox-group label input{
+    padding: 10px;
+    margin: 5px;
+}
+.checkbox-group label{
+padding: 10px;
+}
+.form-group{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    margin: 10px;
+}
+.form-group .form-group input:has(#password){
+    flex-direction: row;
+}
+.form-group span:is(.copy){
+background-color: aquamarine;
+padding: 10px;
+margin: 5px;
+}
+.form-group input{
+    padding: 5px;
+}
+.form-group label{
+    padding: 10px;
+}
+.btn{
+    padding: 10px;
+    text-decoration: none;
+    background-color: cadetblue;
+    border: 0;
+    border-radius: 7px;
+
+}
+.btn:hover{
+ background-color: rgb(121, 188, 190);
+  
+}
